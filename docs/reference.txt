@@ -1,0 +1,2 @@
+cd ~/Documents/MyAudioProject
+g++ main.cpp -I../rtaudio -L../rtaudio/build -lrtaudio -lpthread -lasound -lpulse -o my_audio_app

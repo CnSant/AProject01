@@ -1,0 +1,15 @@
+/home/travarra/Documents/AProject01/build/CMakeFiles/AProject01.dir
+/home/travarra/Documents/AProject01/build/CMakeFiles/edit_cache.dir
+/home/travarra/Documents/AProject01/build/CMakeFiles/rebuild_cache.dir
+/home/travarra/Documents/AProject01/build/CMakeFiles/list_install_components.dir
+/home/travarra/Documents/AProject01/build/CMakeFiles/install.dir
+/home/travarra/Documents/AProject01/build/CMakeFiles/install/local.dir
+/home/travarra/Documents/AProject01/build/CMakeFiles/install/strip.dir
+/home/travarra/Documents/AProject01/build/external/rtaudio/CMakeFiles/rtaudio.dir
+/home/travarra/Documents/AProject01/build/external/rtaudio/CMakeFiles/uninstall.dir
+/home/travarra/Documents/AProject01/build/external/rtaudio/CMakeFiles/edit_cache.dir
+/home/travarra/Documents/AProject01/build/external/rtaudio/CMakeFiles/rebuild_cache.dir
+/home/travarra/Documents/AProject01/build/external/rtaudio/CMakeFiles/list_install_components.dir
+/home/travarra/Documents/AProject01/build/external/rtaudio/CMakeFiles/install.dir
+/home/travarra/Documents/AProject01/build/external/rtaudio/CMakeFiles/install/local.dir
+/home/travarra/Documents/AProject01/build/external/rtaudio/CMakeFiles/install/strip.dir
